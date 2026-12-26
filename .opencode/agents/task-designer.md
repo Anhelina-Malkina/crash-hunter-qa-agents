@@ -15,6 +15,9 @@ permissions:
   - action: read
     resource: "artifacts/*"
     effect: allow
+  - action: read
+    resource: "templates/*"
+    effect: allow
   - action: edit
     resource: "artifacts/*"
     effect: allow
@@ -117,6 +120,7 @@ qa-orchestrator вызывает тебя в одном из двух режим
 2. Artifacts
 - чтение log_analysis.md
 - создание и дополнение task_design.md
+- чтение примера оформления из templates/bug_report_example.md
 
 # Constraints
 <!-- ограничения -->

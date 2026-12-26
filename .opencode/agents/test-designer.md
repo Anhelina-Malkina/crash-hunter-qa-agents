@@ -15,6 +15,9 @@ permissions:
   - action: read
     resource: "artifacts/*"
     effect: allow
+  - action: read
+    resource: "templates/*"
+    effect: allow
   - action: edit
     resource: "artifacts/*"
     effect: allow
@@ -128,6 +131,7 @@ qa-orchestrator вызывает тебя в одном из двух режим
 2. Artifacts
 - чтение log_analysis.md
 - создание и дополнение test_design.md
+- чтение примера оформления из templates/test_case_example.md
 
 # Constraints
 <!-- ограничения -->
@@ -135,6 +139,7 @@ qa-orchestrator вызывает тебя в одном из двух режим
 - в режиме подготовки не создавай тестовые артефакты в Qase
 - не переходи в режим публикации самостоятельно, только по вызову qa-orchestrator
 - работай только с активным проектом Qase; архивные проекты не используй
+- существующим считай только тест-кейс, который лежит в существующем тест-сьюте; тест-кейсы вне тест-сьютов и из корзины Qase не считай существующими и не используй
 - не используй другие Skills
 
 # Output

@@ -206,7 +206,7 @@ with open(
         "r",
         encoding="utf-8"
 ) as file:
-    eval_cases = json.load(file)
+    eval_cases = json.load(file)["eval_cases"]
 
 # Какие Eval Cases запускать. Пустой список [] — запускать все. Пример как вписывать кейсы ["ADV-005", "EVC-001"]
 RUN_ONLY = []
