@@ -1,6 +1,53 @@
 ---
 description: Агент для создания тестовой модели в Qase на основе логов
 mode: subagent
+
+permissions:
+  - action: "*"
+    resource: "*"
+    effect: deny
+  - action: execute
+    resource: "*"
+    effect: allow
+  - action: skill
+    resource: "test-design"
+    effect: allow
+  - action: read
+    resource: "artifacts/*"
+    effect: allow
+  - action: edit
+    resource: "artifacts/*"
+    effect: allow
+  - action: qase_qase_project_context
+    resource: "*"
+    effect: allow
+  - action: qase_qase_get
+    resource: "*"
+    effect: allow
+  - action: qase_qase_list
+    resource: "*"
+    effect: allow
+  - action: qase_qql_search
+    resource: "*"
+    effect: allow
+  - action: qase_qql_help
+    resource: "*"
+    effect: allow
+  - action: qase_qase_tool_help
+    resource: "*"
+    effect: allow
+  - action: qase_qase_discover_tools
+    resource: "*"
+    effect: allow
+  - action: qase_qase_suite_create
+    resource: "*"
+    effect: allow
+  - action: qase_qase_case_create
+    resource: "*"
+    effect: allow
+  - action: qase_qase_case_bulk_create
+    resource: "*"
+    effect: allow
 ---
 
 # Role

@@ -1,6 +1,35 @@
 ---
 description: Агент управления полным циклом тестирования
 mode: primary
+
+permissions:
+  - action: "*"
+    resource: "*"
+    effect: deny
+  - action: subagent
+    resource: "log-analyzer"
+    effect: allow
+  - action: subagent
+    resource: "task-designer"
+    effect: allow
+  - action: subagent
+    resource: "test-designer"
+    effect: allow
+  - action: read
+    resource: "artifacts/*"
+    effect: allow
+  - action: glob
+    resource: "artifacts/*"
+    effect: allow
+  - action: edit
+    resource: "artifacts/*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*.env*"
+    effect: deny
 ---
 
 # Role

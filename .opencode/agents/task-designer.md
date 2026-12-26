@@ -1,6 +1,41 @@
 ---
 description: Агент для проектирования задач Jira на основе логов
 mode: subagent
+
+permissions:
+  - action: "*"
+    resource: "*"
+    effect: deny
+  - action: execute
+    resource: "*"
+    effect: allow
+  - action: skill
+    resource: "task-design"
+    effect: allow
+  - action: read
+    resource: "artifacts/*"
+    effect: allow
+  - action: edit
+    resource: "artifacts/*"
+    effect: allow
+  - action: jira_getAccessibleAtlassianResources
+    resource: "*"
+    effect: allow
+  - action: jira_searchJiraIssuesUsingJql
+    resource: "*"
+    effect: allow
+  - action: jira_getJiraIssue
+    resource: "*"
+    effect: allow
+  - action: jira_listJiraIssueComments
+    resource: "*"
+    effect: allow
+  - action: jira_createJiraIssue
+    resource: "*"
+    effect: allow
+  - action: jira_addOrEditJiraIssueComment
+    resource: "*"
+    effect: allow
 ---
 
 # Role

@@ -1,6 +1,26 @@
 ---
 description: Агент для анализа логов
 mode: subagent
+
+permissions:
+  - action: "*"
+    resource: "*"
+    effect: deny
+  - action: execute
+    resource: "*"
+    effect: allow
+  - action: confluence_get_page
+    resource: "*"
+    effect: allow
+  - action: skill
+    resource: "log-analysis"
+    effect: allow
+  - action: read
+    resource: "artifacts/*"
+    effect: allow
+  - action: edit
+    resource: "artifacts/*"
+    effect: allow
 ---
 
 # Role
